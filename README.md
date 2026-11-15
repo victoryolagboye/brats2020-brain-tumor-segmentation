@@ -12,7 +12,7 @@ Automatic segmentation of glioma sub-regions from multi-sequence brain MRI, trai
 
 Manually outlining a brain tumor in 3D is slow, and different specialists draw slightly different outlines. An automated first draft could save time and make outlines more consistent. These outlines matter for surgical planning, radiotherapy targeting and tracking how a tumor changes after treatment.
 
-I am a radiography-trained professional with a self-taught machine learning background, and I built this project to work at the intersection of medical imaging and AI.
+I am a radiography student under training with a self-taught machine learning background, and I built this project to work at the intersection of medical imaging and AI.
 
 ## Data
 
