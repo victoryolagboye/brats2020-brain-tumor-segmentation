@@ -1,4 +1,5 @@
 # 3D Brain Tumor Segmentation on BraTS2020 (MONAI 3D U-Net)
+**Live demo:** [Slice viewer on Hugging Face Spaces](https://huggingface.co/spaces/Victory1199/brats-tumor-segmentation-demo) | **Model:** [Hugging Face](https://huggingface.co/Victory1199/brats2020-3d-unet)
 
 Automatic segmentation of glioma sub-regions from multi-sequence brain MRI, trained and evaluated with a patient-level split on the BraTS2020 dataset.
 
