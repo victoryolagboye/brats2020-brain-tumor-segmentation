@@ -87,6 +87,22 @@ A possible explanation for the LGG result is the training set's imbalance toward
 - Measure false positives on patients without enhancing tumor.
 - Test generalisation on BraTS-Africa.
 
+## External test on BraTS-Africa
+
+The model was trained only on BraTS2020 and evaluated without any retraining on glioma cases from BraTS-Africa (94 of 95 cases; one was skipped because its T2 file is empty in the Kaggle copy I used, which is a third-party copy and not the official TCIA release).
+
+| Region | BraTS-Africa mean Dice | BraTS-Africa median | BraTS2020 test mean |
+|---|---|---|---|
+| Whole tumor | 0.837 | 0.906 | 0.868 |
+| Tumor core | 0.648 | 0.737 | 0.784 |
+| Enhancing tumor | 0.688 | 0.766 | 0.790 |
+
+Whole-tumor segmentation held up well. Tumor core and enhancing tumor dropped more. Most cases scored well, but 13 of 94 had a whole-tumor Dice below 0.70, including two cases that scored 0 on every region. I have not yet investigated why. Per-case scores are in [`africa_results.csv`](africa_results.csv).
+
+Caveats: a single model, 94 cases and no confidence intervals, so the differences from BraTS2020 are indicative only. The two datasets also differ in scanners, image quality and tumor mix.
+
+Data: BraTS-Africa (Adewole et al.; Anazodo et al.).
+
 ## How to run
 
 The notebook was run on Kaggle (GPU T4 x2) with the BraTS2020 dataset attached as an input.
